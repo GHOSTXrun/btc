@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background: #171815; color: #f5eddb; }
+body { margin: 0; }
+header { display: flex; gap: 1rem; align-items: center; padding: 1rem max(1.2rem, calc((100vw - 1050px)/2)); border-bottom: 1px solid #45483a; }
+header strong, .eyebrow { letter-spacing: .16em; color: #e8a86e; }
+#connection { margin-left: auto; color: #b9c6a0; white-space: nowrap; }
+main { width: min(1050px, calc(100% - 2rem)); margin: 2rem auto 3rem; }
+h1 { margin: 0; font-size: clamp(2rem, 6vw, 4rem); line-height: 1.15; }
+h2 { margin: 0 0 .8rem; font-size: 1.25rem; }
+.intro { max-width: 660px; margin-bottom: 1.7rem; }
+.intro p, #block { color: #c9c6b5; }
+.panel { padding: clamp(.9rem, 3vw, 1.5rem); background: #22241e; border: 1px solid #45483a; border-radius: 12px; min-width: 0; }
+.section-head { display: flex; justify-content: space-between; gap: .9rem; flex-wrap: wrap; }
+.map { --cell: clamp(22px, 7vw, 72px); display: grid; grid-template-columns: repeat(7, var(--cell)); justify-content: center; align-items: center; gap: 4px; padding: 1.3rem .25rem; background: repeating-linear-gradient(168deg,#20221a 0px,#20221a 15px,#27281e 16px,#292a21 19px); border-radius: 8px; }
+.map span { display: grid; place-items: center; height: var(--cell); border: 1px dashed #696659; border-radius: 5px; }
+.map .ember { background: #92512c; border-color: #f8a15d; }
+.map .tide { background: #2e6166; border-color: #8bd0cb; }
+.map .joined { background: #e7bd78; color: #261d12; border-color: #e7bd78; }
+.meeting { margin-bottom: 0; color: #f1cc87; overflow-wrap: anywhere; }
+.columns { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1rem; }
+button, input { font: inherit; border-radius: 6px; padding: .55rem .8rem; }
+button { cursor: pointer; background: #ebae72; color: #241a10; border: 1px solid #ebae72; margin: .25rem .4rem .25rem 0; }
+button:disabled { opacity: .55; cursor: default; }
+button[aria-pressed="true"] { background: #f7eac9; border-color: #f7eac9; }
+input { background: #171815; border: 1px solid #777967; color: inherit; max-width: 100%; }
+#notice { color: #f2bf87; }
+#balances { display: flex; gap: .75rem 1.25rem; flex-wrap: wrap; color: #e8be84; font-weight: 700; }
+#ledger { padding-left: 1.4rem; }
+#archive { color: #b9c6a0; overflow-wrap: anywhere; }
+@media (max-width: 650px) { .columns { grid-template-columns: 1fr; } header { gap: .65rem; font-size: .85rem; } }
