@@ -2,6 +2,8 @@
 
 ![LODE144](site/lode144/assets/LODE144-logo.png)
 
+[项目概念与核心玩法](LODE144-CONCEPT.md)
+
 需要 Node.js 22.13+，无需安装依赖。首次启动创建 SQLite 矿季，默认保存在 `.minechy/lode144.sqlite`。
 
 ```powershell
