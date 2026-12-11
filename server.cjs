@@ -41,6 +41,8 @@ async function payload(req) {
   } catch { throw Object.assign(new Error('请求格式无效'), { status: 400 }); }
 }
 
+const lode144 = require('./lode144/service.cjs').createService();
+
 const assets = new Map([
   ['/', ['coop/index.html', 'text/html']],
   ['/coop.js', ['coop/app.js', 'text/javascript']],
@@ -51,6 +53,7 @@ const assets = new Map([
 http.createServer(async (req, res) => {
   try {
     const path = new URL(req.url, 'http://localhost').pathname;
+    if (await lode144(req, res, path, json, payload)) return;
     const token = req.headers.authorization?.split(' ')[1];
     const role = Object.keys(state.players).find(key => state.players[key] === token) || null;
     if (req.method === 'GET' && path === '/api/state') return json(res, 200, view(role));
@@ -85,4 +88,4 @@ http.createServer(async (req, res) => {
     if (!error.status) console.error(error);
     json(res, error.status || 500, { error: error.status ? error.message : '服务器无法保存操作' });
   }
-}).listen(port, host, () => console.log('Minechy http://' + host + ':' + port));
+}).listen(port, host, function () { console.log('Minechy http://' + host + ':' + this.address().port); });
