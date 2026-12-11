@@ -1,0 +1,50 @@
+{
+  "blocks": {
+    "url": "https://mempool.space/api/v1/blocks",
+    "retrievedUtc": "2026-12-11T03:30:09+00:00",
+    "file": "blocks.json",
+    "bytes": 29764
+  },
+  "next": {
+    "url": "https://mempool.space/api/v1/fees/mempool-blocks",
+    "retrievedUtc": "2026-12-11T03:30:09+00:00",
+    "file": "next.json",
+    "bytes": 1941
+  },
+  "hashrate": {
+    "url": "https://mempool.space/api/v1/mining/hashrate/3d",
+    "retrievedUtc": "2026-12-11T03:30:09+00:00",
+    "file": "hashrate.json",
+    "bytes": 292
+  },
+  "adjustment": {
+    "url": "https://mempool.space/api/v1/difficulty-adjustment",
+    "retrievedUtc": "2026-12-11T03:30:15+00:00",
+    "file": "adjustment.json",
+    "bytes": 344
+  },
+  "prices": {
+    "url": "https://mempool.space/api/v1/prices",
+    "retrievedUtc": "2026-12-11T03:30:15+00:00",
+    "file": "prices.json",
+    "bytes": 105
+  },
+  "rewards": {
+    "url": "https://mempool.space/api/v1/mining/reward-stats/144",
+    "retrievedUtc": "2026-12-11T03:30:15+00:00",
+    "file": "rewards.json",
+    "bytes": 109
+  },
+  "pools": {
+    "url": "https://mempool.space/api/v1/mining/pools/1w",
+    "retrievedUtc": "2026-12-11T03:30:21+00:00",
+    "file": "pools.json",
+    "bytes": 3073
+  },
+  "etchy": {
+    "url": "https://api.etchy.fun/api/v1/stats",
+    "retrievedUtc": "2026-12-11T03:30:20+00:00",
+    "file": "etchy.json",
+    "bytes": 587
+  }
+}

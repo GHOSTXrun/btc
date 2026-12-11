@@ -1,0 +1,282 @@
+{
+  "source": "https://minechy.fun/",
+  "data_capture_time_utc": "2026-12-11T03:30:21+00:00",
+  "pages": [
+    "https://minechy.fun/"
+  ],
+  "original_files": [
+    {
+      "path": "site/assets/fonts/paper-mono-400.woff2",
+      "url": "https://minechy.fun/assets/fonts/paper-mono-400.woff2",
+      "bytes": 37896,
+      "sha256": "bfbfc87e5003ce0c742ea5a1584c4ebf18344b2e779f795fa90fec39b1eaae38"
+    },
+    {
+      "path": "site/assets/fonts/paper-mono-500.woff2",
+      "url": "https://minechy.fun/assets/fonts/paper-mono-500.woff2",
+      "bytes": 38264,
+      "sha256": "54a91ba2ca46cc3bbffc11b1f9d0ce9feece02b6371fdd0f2c682cf277e90f4d"
+    },
+    {
+      "path": "site/assets/fonts/schibsted.woff2",
+      "url": "https://minechy.fun/assets/fonts/schibsted.woff2",
+      "bytes": 46752,
+      "sha256": "4c8b93f431d462c696e12b9d6a033feb3394d36e66e781357c496b95d8a75e05"
+    },
+    {
+      "path": "site/assets/img/etchy.webp",
+      "url": "https://minechy.fun/assets/img/etchy.webp",
+      "bytes": 10900,
+      "sha256": "3936ef7c516291f4db3f0cf3a71af1921cdf0848d4c1a7bc1f94657f32e0484b"
+    },
+    {
+      "path": "site/assets/img/favicon.png",
+      "url": "https://minechy.fun/assets/img/favicon.png",
+      "bytes": 5788,
+      "sha256": "2747301f0460079be87bf34e2567636b12afd0beaca8b7ddf9a059d679a4b113"
+    },
+    {
+      "path": "site/assets/img/grain.png",
+      "url": "https://minechy.fun/assets/img/grain.png",
+      "bytes": 40382,
+      "sha256": "9282899f1113c9adc511515d78ad3865029e31cb9c8c00c9ef2571a633b552fa"
+    },
+    {
+      "path": "site/assets/img/og.jpg",
+      "url": "https://minechy.fun/assets/img/og.jpg",
+      "bytes": 139519,
+      "sha256": "fce43f044ad42fba0314ef631b0cdc7272224e1d06cca5e8c0e6ec6b84533233"
+    },
+    {
+      "path": "site/assets/img/quarry.webp",
+      "url": "https://minechy.fun/assets/img/quarry.webp",
+      "bytes": 64456,
+      "sha256": "6741ada59eec61fb024f70f58a84057c8b8d6372aacb172c0ca1f44321c5617b"
+    },
+    {
+      "path": "site/assets/img/stone-pick-160.png",
+      "url": "https://minechy.fun/assets/img/stone-pick-160.png",
+      "bytes": 36548,
+      "sha256": "e5b91de5fa014f25f88210b3d1ac96a61eec146bd78851f3ba5a0b82313b4073"
+    },
+    {
+      "path": "site/assets/img/stone-pick.webp",
+      "url": "https://minechy.fun/assets/img/stone-pick.webp",
+      "bytes": 34832,
+      "sha256": "a0bb3c3da7cf04614af09a98cdd7d130c859a76741b35a29d961588d1665011d"
+    },
+    {
+      "path": "site/assets/img/stone.webp",
+      "url": "https://minechy.fun/assets/img/stone.webp",
+      "bytes": 30558,
+      "sha256": "2b16a3acbbc22ca400be085b06a4f476a3d0c2f6f10302e3a4dbb78108137741"
+    },
+    {
+      "path": "site/assets/img/touch-icon.png",
+      "url": "https://minechy.fun/assets/img/touch-icon.png",
+      "bytes": 29676,
+      "sha256": "0c90995f8c2d27e5fadaa88ca320c07d008b61e7b159442c0813a9be6a0b44da"
+    },
+    {
+      "path": "site/assets/logos/bitcoin.svg",
+      "url": "https://minechy.fun/assets/logos/bitcoin.svg",
+      "bytes": 2084,
+      "sha256": "551c3d5fe4751a9ca984a0c9046e7997fc2736323900895d27ab424f6a144187"
+    },
+    {
+      "path": "site/assets/logos/meteora.svg",
+      "url": "https://minechy.fun/assets/logos/meteora.svg",
+      "bytes": 2123,
+      "sha256": "d5494619e99b6db62ce55a479b94926f5784d30f0d96c361172ee6458b8f3636"
+    },
+    {
+      "path": "site/assets/logos/solana.svg",
+      "url": "https://minechy.fun/assets/logos/solana.svg",
+      "bytes": 1813,
+      "sha256": "389f478488e06145d48e7f04af3d790e184cca2ac0fe49f788fe15f80fd99c98"
+    },
+    {
+      "path": "site/assets/logos/wbtc.png",
+      "url": "https://minechy.fun/assets/logos/wbtc.png",
+      "bytes": 18748,
+      "sha256": "a5ee79c99943f54a94fc41870bb1b5a3e6832e959926342b25ffbc0aa0141793"
+    },
+    {
+      "path": "site/assets/pools/antpool.svg",
+      "url": "https://minechy.fun/assets/pools/antpool.svg",
+      "bytes": 638,
+      "sha256": "3db93c732e91234b892660f3bccf6ccfd545635f669848b67ddd8cf2e740fa2d"
+    },
+    {
+      "path": "site/assets/pools/binancepool.svg",
+      "url": "https://minechy.fun/assets/pools/binancepool.svg",
+      "bytes": 1095,
+      "sha256": "3b77cfde267d22989be8e08ac0315181ea4a5341db1dce77bf8f74f2b0c2eb1e"
+    },
+    {
+      "path": "site/assets/pools/braiinspool.svg",
+      "url": "https://minechy.fun/assets/pools/braiinspool.svg",
+      "bytes": 21255,
+      "sha256": "58896c53432f61ccdcc9c819835d8bc93c8fd51292b02761188e25a8a6ddcc86"
+    },
+    {
+      "path": "site/assets/pools/btccom.svg",
+      "url": "https://minechy.fun/assets/pools/btccom.svg",
+      "bytes": 6528,
+      "sha256": "ee7b6fffa80f13075be9a3757e4818a76166a1b7d9e4819a331d11a548c8fbbd"
+    },
+    {
+      "path": "site/assets/pools/cloverpool.svg",
+      "url": "https://minechy.fun/assets/pools/cloverpool.svg",
+      "bytes": 24411,
+      "sha256": "61d65de850cb282ea717221c1813499fc62d0b9cc3860903753a38e53893e9ab"
+    },
+    {
+      "path": "site/assets/pools/emcdpool.svg",
+      "url": "https://minechy.fun/assets/pools/emcdpool.svg",
+      "bytes": 1125,
+      "sha256": "a46e960201a58e645b21a993ef3230d172a9abc252ad13b31746cf0837ad8621"
+    },
+    {
+      "path": "site/assets/pools/f2pool.svg",
+      "url": "https://minechy.fun/assets/pools/f2pool.svg",
+      "bytes": 2857,
+      "sha256": "224f0c16f65fbc8fb9d3dd7f89551a4c4feb04123118beade4e021523555044f"
+    },
+    {
+      "path": "site/assets/pools/foundryusa.svg",
+      "url": "https://minechy.fun/assets/pools/foundryusa.svg",
+      "bytes": 455,
+      "sha256": "a4bbc5b7f2144b25eaaea0e605eca7020752dd9e795a51237310719ac73cfb5a"
+    },
+    {
+      "path": "site/assets/pools/kucoinpool.svg",
+      "url": "https://minechy.fun/assets/pools/kucoinpool.svg",
+      "bytes": 2003,
+      "sha256": "57cb72b48ec9c95fe82da22d6f68c1ec7aaf86f1c970b059323a943a4db32e0b"
+    },
+    {
+      "path": "site/assets/pools/luxor.svg",
+      "url": "https://minechy.fun/assets/pools/luxor.svg",
+      "bytes": 2769,
+      "sha256": "00462473f5bd857aeb8c1cc28ad0b649aba3148eebde10bb62ea61a3a5a1cd5c"
+    },
+    {
+      "path": "site/assets/pools/marapool.svg",
+      "url": "https://minechy.fun/assets/pools/marapool.svg",
+      "bytes": 1683,
+      "sha256": "d63b4b5a36ddf6a263f1937afb5942fd6cd1be05a92ecf8238067a59209834de"
+    },
+    {
+      "path": "site/assets/pools/ocean.svg",
+      "url": "https://minechy.fun/assets/pools/ocean.svg",
+      "bytes": 3051,
+      "sha256": "83bf6a7da43540e751d293de30d5985a9578a83773eb87cc60d2ebb4a8f2edd1"
+    },
+    {
+      "path": "site/assets/pools/poolin.svg",
+      "url": "https://minechy.fun/assets/pools/poolin.svg",
+      "bytes": 897,
+      "sha256": "55e3305a15a55fdf027ef4d5edcb98b871795043f16b2799c4576c9a7f1ab23f"
+    },
+    {
+      "path": "site/assets/pools/sbicrypto.svg",
+      "url": "https://minechy.fun/assets/pools/sbicrypto.svg",
+      "bytes": 1681,
+      "sha256": "e8a05bfe86386e524f6e975434c6c1ffed8a077c770e7d8327241aa5090e73fe"
+    },
+    {
+      "path": "site/assets/pools/secpool.svg",
+      "url": "https://minechy.fun/assets/pools/secpool.svg",
+      "bytes": 3632,
+      "sha256": "2c3fa8dd68eea8e2a8860075b6df1f20ca6aed14414c1361333101159d61d105"
+    },
+    {
+      "path": "site/assets/pools/spiderpool.svg",
+      "url": "https://minechy.fun/assets/pools/spiderpool.svg",
+      "bytes": 1715,
+      "sha256": "bd4159b7cc3de758f77f617d25cf8353b5cdb1d7adadf775b4498b319297fca0"
+    },
+    {
+      "path": "site/assets/pools/trustpool.svg",
+      "url": "https://minechy.fun/assets/pools/trustpool.svg",
+      "bytes": 318,
+      "sha256": "37cead9058b665fd8a346ead6e34816693cfbc0e193986363a8499419e59eeaa"
+    },
+    {
+      "path": "site/assets/pools/ultimuspool.svg",
+      "url": "https://minechy.fun/assets/pools/ultimuspool.svg",
+      "bytes": 982,
+      "sha256": "8bff5c58f6e89e03c3a4c75de7399f7b94ce02cd8a7aa6129940733c502a634f"
+    },
+    {
+      "path": "site/assets/pools/unknown.svg",
+      "url": "https://minechy.fun/assets/pools/unknown.svg",
+      "bytes": 1163,
+      "sha256": "aa0e7f4d2e19bd5831a7b00daec72a2b720067a0573af28cb09b4a504d62e0c1"
+    },
+    {
+      "path": "site/assets/pools/viabtc.svg",
+      "url": "https://minechy.fun/assets/pools/viabtc.svg",
+      "bytes": 6421,
+      "sha256": "4e782a4d7cbbd5513a7e3436a80922e8919c235dfd4fc98d2ffda15ae5569340"
+    },
+    {
+      "path": "site/assets/pools/whitepool.svg",
+      "url": "https://minechy.fun/assets/pools/whitepool.svg",
+      "bytes": 864,
+      "sha256": "3c7af52ec08adda7a6df1a86503a3e9ade4c451059894f5c5f79dada4519c9da"
+    },
+    {
+      "path": "site/css/minechy.css",
+      "url": "https://minechy.fun/css/minechy.css",
+      "bytes": 27910,
+      "sha256": "7aaa8ec202e54feec1bb7f2df098d38c4549dde5ea431d1e3da2ad2399c8c1a2"
+    },
+    {
+      "path": "site/index.html",
+      "url": "https://minechy.fun/",
+      "bytes": 15624,
+      "sha256": "152f0a183f7957eeb8bc55b634156662aa6a4d3ecda4ffdb69d10631ab6d7409"
+    },
+    {
+      "path": "site/js/app.js",
+      "url": "https://minechy.fun/js/app.js",
+      "bytes": 29726,
+      "sha256": "89d6eef1ac5b91e4d68a737f5d508bc2a049f0d034ed7298c54abb279633179d"
+    },
+    {
+      "path": "site/js/edges.js",
+      "url": "https://minechy.fun/js/edges.js",
+      "bytes": 3422,
+      "sha256": "e4d769d39e5fae5e850ecac574ab166b786f71052dfa8958af1668242d395727"
+    },
+    {
+      "path": "site/js/quarry.js",
+      "url": "https://minechy.fun/js/quarry.js",
+      "bytes": 1669,
+      "sha256": "761df1fd941ecee32b7d301dc0ac94123ae3a8940d52298c1414c4e769463333"
+    },
+    {
+      "path": "site/js/snap.js",
+      "url": "https://minechy.fun/js/snap.js",
+      "bytes": 3598,
+      "sha256": "538a72f0b25be8af7f4510d61462531a5f9bc02ace71481f4102f75cd70516a1"
+    },
+    {
+      "path": "site/js/world.js",
+      "url": "https://minechy.fun/js/world.js",
+      "bytes": 38335,
+      "sha256": "ef92c35343b7d6832db332c049543965dc222bfef8a75690c7da0418a1f18bca"
+    },
+    {
+      "path": "site/vendor/web3.iife.min.js",
+      "url": "https://minechy.fun/vendor/web3.iife.min.js",
+      "bytes": 484077,
+      "sha256": "ecfdbe556175b8e7598c7b4189c5abd5b37858671bbb115799fa2b7c0b3715f4"
+    }
+  ],
+  "unavailable": [
+    "vendor/index.iife.min.js.map (third-party library debugging map, URL returned HTML)"
+  ]
+}

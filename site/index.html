@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Minechy · Launch Runes. Mine Bitcoin.</title>
+<meta name="description" content="Minechy is the mining launchpad on Etchy. Launch a real Bitcoin Rune that trades at Solana speed, while its fees rent hashrate that mines BTC for its holders.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="Minechy · Launch Runes. Mine Bitcoin.">
+<meta property="og:description" content="The mining launchpad on Etchy. Every Rune's fees rent hashrate that mines real BTC for its holders, paid every 144 blocks.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://minechy.fun/">
+<meta property="og:image" content="https://minechy.fun/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://minechy.fun/assets/img/og.jpg">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/schibsted.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/stone.webp" as="image">
+<link rel="stylesheet" href="css/minechy.css">
+</head>
+<body>
+
+<header class="top wrap">
+  <a class="brand" href="./" aria-label="Minechy home"><img src="assets/img/stone-pick-160.png" alt="" width="27" height="33"><span>Minechy</span></a>
+  <nav class="links" aria-label="Sections">
+    <a href="#how">How it mines</a>
+    <a href="#launch">Launch</a>
+    <a href="#payouts">Payouts</a>
+    <a href="#network">Bitcoin now</a>
+  </nav>
+  <button class="btn stone sm" id="connect" type="button">Connect wallet</button>
+</header>
+
+<main>
+  <!-- HERO: the headline over the live chain -->
+  <section class="hero" id="top">
+    <div class="wrap hero-copy">
+      <div class="hero-main">
+        <h1><span>Launch Runes.</span><span>Mine Bitcoin.</span></h1>
+        <div class="hero-side">
+          <p>Minechy is the mining launchpad on Etchy. Your Rune is etched on Bitcoin and trades at Solana speed, while its fees rent hashrate that mines real BTC for everyone who holds it.</p>
+          <div class="ctas">
+            <a class="btn stone" href="#launch">Launch a Rune</a>
+            <a class="btn line" href="#how">How it mines</a>
+          </div>
+          <button class="ca-chip" type="button" data-ca="38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump" aria-label="Copy Minechy's contract address"><span class="ca-k">CA</span><code class="ca-v"><span class="ca-full">38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump</span><span class="ca-short">38Lpej…f75spump</span></code><span class="ca-c">Copy</span></button>
+        </div>
+      </div>
+      <div class="quarry" aria-hidden="true"><canvas id="quarry"></canvas></div>
+    </div>
+
+    <div class="chain" aria-label="The latest Bitcoin blocks, live">
+      <div class="rail" id="rail"></div>
+    </div>
+    <p class="wrap chain-note">Live from Bitcoin. Every stone is a real block, newest first. The one with the pick is being mined right now.</p>
+  </section>
+
+  <!-- HOW: one sticky stage, five scenes, real numbers only -->
+  <section class="how" id="how">
+    <div class="wrap how-head">
+      <h2>One Rune, one mine.</h2>
+      <p>Each Rune opens with a mine of its own. Trading feeds it, rented hashrate works it, and its holders are paid from it.</p>
+    </div>
+    <div class="wrap how-grid">
+      <div class="stage" aria-hidden="true">
+        <div class="route" style="--p:0"><i class="rl"><b></b></i><span class="on">Trade</span><span>Fee</span><span>Mine</span><span>Pool</span><span>Holders</span></div>
+        <div class="scene on" data-s="0">
+          <div class="logos"><img src="assets/logos/solana.svg" alt=""><img src="assets/logos/meteora.svg" alt=""></div>
+          <b class="big" data-k="vol24">$11.6M</b>
+          <span>traded on Etchy in the last 24 hours</span>
+        </div>
+        <div class="scene" data-s="1">
+          <div class="logos"><img class="st" src="assets/img/etchy.webp" alt=""><img src="assets/logos/bitcoin.svg" alt=""></div>
+          <b class="big" data-k="btcpaid">3.66 BTC</b>
+          <span>paid out by Etchy in real BTC so far</span>
+        </div>
+        <div class="scene" data-s="2">
+          <div class="logos"><img class="st" src="assets/img/stone-pick.webp" alt=""></div>
+          <b class="big" data-k="hashprice">$20.60</b>
+          <span>what one PH/s of hashrate earns a day right now</span>
+        </div>
+        <div class="scene" data-s="3">
+          <div class="logos pools" data-k="poollogos"></div>
+          <b class="big" data-k="hashrate">966.6 EH/s</b>
+          <span>Bitcoin's hashrate right now</span>
+        </div>
+        <div class="scene" data-s="4">
+          <div class="logos"><img src="assets/logos/bitcoin.svg" alt=""><img src="assets/logos/wbtc.png" alt=""></div>
+          <b class="big" data-k="close">Block 979,632</b>
+          <span>where the current round pays out</span>
+        </div>
+      </div>
+      <ol class="steps">
+        <li data-s="0"><div class="mini" aria-hidden="true"><img src="assets/logos/solana.svg" alt=""><img src="assets/logos/meteora.svg" alt=""></div><h3>A trade on Solana</h3><p>Your Rune trades on Etchy's WBTC curve, then in a locked Meteora pool. Every trade pays a fee.</p></li>
+        <li data-s="1"><div class="mini" aria-hidden="true"><img src="assets/img/etchy.webp" alt=""><img src="assets/logos/bitcoin.svg" alt=""></div><h3>The fee arrives as real BTC</h3><p>Etchy's fee router sends the creator side of each fee to the Rune's mine on Bitcoin, in BTC, every few minutes.</p></li>
+        <li data-s="2"><div class="mini" aria-hidden="true"><img src="assets/img/stone-pick-160.png" alt=""></div><h3>The mine rents hashrate</h3><p>The mine spends that BTC on SHA-256 hashrate from the open market, around the clock, at the going hashprice.</p></li>
+        <li data-s="3"><div class="mini" aria-hidden="true" data-k="poollogos"></div><h3>The hashrate mines in a pool</h3><p>Every terahash points at a pool that pays for each share, so mined BTC comes in every day instead of once in a lifetime.</p></li>
+        <li data-s="4"><div class="mini" aria-hidden="true"><img src="assets/logos/bitcoin.svg" alt=""><img src="assets/logos/wbtc.png" alt=""></div><h3>Holders are paid in BTC</h3><p>Every 144 blocks the mine pays its holders, pro rata. BTC to Rune holders on Bitcoin, WBTC to holders on Solana.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- STUDIO: the launch, written as one sentence, on Etchy's stone -->
+  <section class="studio" id="launch" data-edge="both">
+    <div class="wrap studio-in">
+      <div class="studio-main">
+        <h2>Etch it once. It mines from the first trade.</h2>
+        <form id="f" class="sentence" novalidate autocomplete="off">
+          <p class="line">
+            Etch <span class="field"><input id="nm" maxlength="32" placeholder="Ember Vein" aria-label="Rune name" spellcheck="false"></span>
+            on Bitcoin as <span class="field tk"><i>$</i><input id="tk" maxlength="10" placeholder="VEIN" aria-label="Ticker, 2 to 10 letters or digits" spellcheck="false"></span>,
+            open it with a first buy of <span class="field num"><input id="db" inputmode="decimal" value="0.1" aria-label="First buy in SOL"></span> SOL,
+            and send its fees to its own mine.
+          </p>
+          <div class="extras">
+            <label class="drop" id="drop" tabindex="0">
+              <input type="file" id="pic" accept="image/png,image/jpeg,image/webp" hidden>
+              <span class="thumb" id="thumb" aria-hidden="true"></span>
+              <span class="drop-t"><b id="dropT">Add a picture</b><small id="dropS">PNG, JPG or WEBP. Skip it and the Rune gets a stone with its ticker carved in.</small></span>
+            </label>
+            <label class="desc"><span>Description</span><textarea id="ds" maxlength="512" rows="2" placeholder="One line about the Rune (optional)"></textarea></label>
+            <div class="socials">
+              <label><span>X</span><input id="sx" placeholder="https://x.com/…" inputmode="url"></label>
+              <label><span>Telegram</span><input id="stg" placeholder="https://t.me/…" inputmode="url"></label>
+              <label><span>Website</span><input id="sw" placeholder="https://…" inputmode="url"></label>
+            </div>
+          </div>
+          <div class="go">
+            <button class="btn ink" type="submit" id="go">Launch on Etchy</button>
+            <p class="err" id="err" role="alert"></p>
+          </div>
+          <p class="fine">Your wallet signs the launch and pays for the etch, the first buy and network fees. Etchy etches the Rune on Bitcoin within about an hour, then opens the bridge both ways. Minechy never holds your keys.</p>
+        </form>
+      </div>
+      <aside class="preview" aria-label="Preview of your Rune">
+        <div class="pv-pic" id="pvPic"></div>
+        <div class="pv-name"><b id="pvName">Ember Vein</b><span id="pvTk">$VEIN</span></div>
+        <ul class="pv-facts">
+          <li><img src="assets/logos/bitcoin.svg" alt=""><span>A real Rune on Bitcoin</span></li>
+          <li><img src="assets/logos/solana.svg" alt=""><span>Trades on Solana from the launch</span></li>
+          <li><img src="assets/img/stone-pick-160.png" alt=""><span>Its mine opens with the first trade</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PAYOUTS: rounds counted in Bitcoin blocks -->
+  <section class="payouts" id="payouts">
+    <div class="wrap pay-grid">
+      <div class="pay-copy">
+        <h2>Paid every 144 blocks.</h2>
+        <p>A round is 144 Bitcoin blocks, about a day. When it closes, the mine splits what it mined across everyone who holds the Rune, by the size of each holding. Nobody claims anything.</p>
+        <ul class="lands">
+          <li><img src="assets/logos/bitcoin.svg" alt=""><div><b>Held on Bitcoin</b><span>BTC goes to the address that holds the Rune.</span></div></li>
+          <li><img src="assets/logos/wbtc.png" alt=""><div><b>Held on Solana</b><span>WBTC goes to the wallet that holds the token.</span></div></li>
+        </ul>
+      </div>
+      <figure class="dial" aria-label="Progress of the current payout round">
+        <svg id="dial" viewBox="0 0 600 600" role="img"></svg>
+        <figcaption class="dial-c">
+          <b id="dLeft">13</b>
+          <span id="dLeftL">blocks until this round pays out</span>
+          <small id="dAt">at block 979,632 · about 2 h 19 min</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- NETWORK: the real chain, big numbers, who finds the blocks -->
+  <section class="network" id="network">
+    <div class="wrap">
+      <h2 class="net-h">Bitcoin, right now.</h2>
+      <div class="hr">
+        <b id="hr">966.6</b><span class="u">EH/s</span>
+        <p>Bitcoin's hashrate. Every Minechy mine rents its own slice of it.</p>
+      </div>
+      <div class="facts">
+        <div class="fact">
+          <span class="fl">Next difficulty adjustment</span>
+          <b id="adjC">−6.4%</b>
+          <div class="bar"><i id="adjBar" style="width:92%"></i></div>
+          <small id="adjL">in 157 blocks, at block 979,776</small>
+        </div>
+        <div class="fact">
+          <span class="fl">Hashprice</span>
+          <b id="hp">$20.60</b>
+          <small>per PH/s a day, at <span id="btc">$46,971</span> a bitcoin</small>
+        </div>
+        <div class="fact">
+          <span class="fl">Next halving</span>
+          <b id="hv">70,381</b>
+          <small id="hvL">blocks away, around May 2028</small>
+        </div>
+      </div>
+      <div class="pools-w">
+        <h3>Who found the last <span id="pt">941</span> blocks</h3>
+        <div class="pbar" id="pbar"></div>
+        <ul class="plist" id="plist"></ul>
+      </div>
+      <div class="mines">
+        <h3>Mines on Minechy</h3>
+        <div class="mrow" id="mrow">
+          <a class="mine yours" href="#launch">
+            <i class="mthumb" data-mine="minechy-your-rune" data-pal="ember" aria-hidden="true"></i>
+            <b>Your Rune's mine</b>
+            <span>Opens the moment it launches</span>
+          </a>
+          <div class="mine open"><i class="mthumb" data-mine="minechy-open-1" data-pal="slate" aria-hidden="true"></i><b>Open</b><span>Launch to start mining</span></div>
+          <div class="mine open"><i class="mthumb" data-mine="minechy-open-2" data-pal="slate" aria-hidden="true"></i><b>Open</b><span>Launch to start mining</span></div>
+          <div class="mine open"><i class="mthumb" data-mine="minechy-open-3" data-pal="slate" aria-hidden="true"></i><b>Open</b><span>Launch to start mining</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ETCHY: what it is built on, live -->
+  <section class="etchy" id="etchy">
+    <div class="wrap etchy-in">
+      <div class="etchy-h">
+        <img src="assets/img/etchy.webp" alt="Etchy" width="80" height="97">
+        <h2>Built on Etchy.</h2>
+        <p>Every Minechy Rune is a real Etchy launch: etched on Bitcoin, logo inscribed, bridged 1:1 between Bitcoin and Solana.</p>
+      </div>
+      <dl class="estats">
+        <div><dt>traded on Etchy</dt><dd id="eVol">$54.7M</dd></div>
+        <div><dt>traders</dt><dd id="eTr">60,787</dd></div>
+        <div><dt>Runes on Bitcoin</dt><dd id="eRu">1,424</dd></div>
+        <div><dt>paid out in real BTC</dt><dd id="eBtc">3.66 BTC</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <a class="brand" href="#top"><img src="assets/img/stone-pick-160.png" alt="" width="27" height="33"><span>Minechy</span></a>
+  <p>Minechy is built on Etchy and is not affiliated with it. Block data from mempool.space.</p>
+  <nav><a href="https://etchy.fun" target="_blank" rel="noopener">Etchy</a><a href="https://mempool.space" target="_blank" rel="noopener">mempool.space</a></nav>
+  <div class="ft-row"><button class="ca-chip ft-ca" type="button" data-ca="38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump" aria-label="Copy Minechy's contract address"><span class="ca-k">CA</span><code class="ca-v"><span class="ca-full">38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump</span><span class="ca-short">38Lpej…f75spump</span></code><span class="ca-c">Copy</span></button></div>
+</footer>
+
+<!-- the dock: the block being mined + the one action -->
+<div class="dock" id="dock" aria-hidden="true">
+  <img src="assets/img/stone-pick-160.png" alt="" width="20" height="24">
+  <span class="dk-t">Mining block <b id="dkH">979,620</b> · <span class="clk" id="dkS">4:12</span></span>
+  <a class="btn stone sm" href="#launch" tabindex="-1">Launch a Rune</a>
+</div>
+
+<!-- launch modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="sheet">
+    <div class="sh-top"><h3 id="mt">Launching</h3><button class="x" id="mx" type="button" aria-label="Close">Close</button></div>
+    <ol class="msteps" id="msteps"></ol>
+    <p class="mmsg" id="mmsg" aria-live="polite"></p>
+  </div>
+</div>
+
+<script src="js/snap.js"></script>
+<script src="js/app.js"></script>
+<script src="js/edges.js"></script>
+<script type="module" src="js/quarry.js"></script>
+</body>
+</html>
